@@ -1,0 +1,37 @@
+# Configuration for software_config_extractor.py
+#
+# For each HelmRelease under `helmreleases`, prints the deployed chart/app
+# versions and the Helm values (`helm get values`) of the release it manages.
+# The Helm release name, namespace and target cluster are all taken from the
+# HelmRelease itself.
+
+# Kubeconfig containing every context referenced below.
+# null -> $KUBECONFIG / ~/.kube/config.
+kubeconfig: null
+
+# Where the Flux HelmRelease resources live.
+flux-resources:
+  # kubeconfig context of the main cluster holding all HelmReleases.
+  context: infra:za-aa-k8s-master01-k8s
+  namespace: flux-services
+  helmrelease_api_version: v2
+
+# HelmRelease names (in flux-resources.namespace) to report on.
+helmreleases:
+  - central-controller
+  - central-controller-tmc
+  - central-controller-csp
+  - central-controller-oso
+  - central-controller-sdp
+  - data-product-dashboard
+  - ska001-dish
+  - ska036-dish
+  - ska077-dish
+  - ska100-dish
+
+# Used to map the kubeConfig secret name to the cluster context in which the HelmRelease is deployed.
+cluster_contexts:
+  vault-mid-aa-ska001-kubeconfig: infra:za-aa-ska001-k8s
+  vault-mid-aa-ska036-kubeconfig: infra:za-aa-ska036-k8s
+  vault-mid-aa-ska077-kubeconfig: infra:za-aa-ska077-k8s
+  vault-mid-aa-ska100-kubeconfig: infra:za-aa-ska100-k8s
