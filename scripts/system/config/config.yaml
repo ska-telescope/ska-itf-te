@@ -23,11 +23,25 @@ helmreleases:
   - central-controller-csp
   - central-controller-oso
   - central-controller-sdp
+  - central-controller-cbf-tdc-mcs
+  - central-controller-cbf-ec
   - data-product-dashboard
   - ska001-dish
+  - ska001-dish-lmc
+  - ska001-dish-spfrx
+  - ska001-dish-spfc
   - ska036-dish
+  - ska036-dish-lmc
+  - ska036-dish-spfc
+  - ska036-dish-spfrx
   - ska077-dish
+  - ska077-dish-lmc
+  - ska077-dish-spfrx
+  - ska077-dish-spfc
   - ska100-dish
+  - ska100-dish-lmc
+  - ska100-dish-spfrx
+  - ska100-dish-spfc
 
 # Used to map the kubeConfig secret name to the cluster context in which the HelmRelease is deployed.
 cluster_contexts:
