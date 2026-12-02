@@ -1,6 +1,8 @@
 # Version History
 
 ## Unreleased
+
+## 32.5.0
 * [AT-850]
   * Add attributes from meerkat wms tango devices to central controller archive config
 * [AT-3885]
