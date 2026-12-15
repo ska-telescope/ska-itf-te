@@ -80,7 +80,6 @@ info-sut-on-demand:
     action: stop
 
 k8s-test-runner:
-  stage: testing
   # tags:
   #   - ska-k8srunner-za-itf
   artifacts:
