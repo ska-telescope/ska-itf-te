@@ -146,8 +146,8 @@ k8s-test-runner:
     K8S_SKIP_DEP_BUILD: "true"
 
 stop-k8s-test-runner:
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   script:
     - make remove-sut-deployment
   extends:
