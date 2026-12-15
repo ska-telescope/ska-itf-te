@@ -1,6 +1,8 @@
 # Version History
 
 ## Unreleased
+* [AT-3977]
+  * change pipeline runners back to stfc as itf is down
 
 ## 32.5.0
 * [AT-850]
