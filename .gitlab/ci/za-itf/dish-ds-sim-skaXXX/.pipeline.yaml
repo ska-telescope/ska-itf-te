@@ -2,7 +2,7 @@
 # # Dish Strcuture Simulator related CICD jobs
 # ############################################
 .dish-sim-env:
-  tags:
+  # tags:
     # - ska-k8srunner-za-itf
   extends:
     - .dish_rules
