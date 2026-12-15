@@ -1,7 +1,7 @@
 .cbf-eng-console:
   # tags:
   #   - ska-k8srunner-za-itf
-    - .staging_rules
+  #   - .staging_rules
   stage: platform
   variables:
     KUBE_NAMESPACE: cbf-engineering-console
