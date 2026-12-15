@@ -1,6 +1,8 @@
 # Version History
 
 ## Unreleased
+* [AT-3977]
+  * point k8srunners back from itf to default
 
 ## 32.5.0
 * [AT-850]
