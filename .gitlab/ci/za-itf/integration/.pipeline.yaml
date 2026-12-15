@@ -1,7 +1,7 @@
 .integration-env:
   stage: integration
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   extends:
     - .integration_rules
   variables:

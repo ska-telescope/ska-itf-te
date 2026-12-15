@@ -1,8 +1,8 @@
 ### SPOOKD GHOST DEVICE DEPLOYMENT
 deploy-spookd:
   stage: platform
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   variables:
     KUBE_NAMESPACE: spookd
     KUBE_APP: ska-mid-itf-ghosts

@@ -18,7 +18,7 @@ variables:
 .testing-env:
   stage: testing
   tags:
-    - ska-k8srunner-za-itf
+    # - ska-k8srunner-za-itf
   extends:
     - .testing_rules
   variables:

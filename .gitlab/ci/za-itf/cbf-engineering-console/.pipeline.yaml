@@ -1,6 +1,6 @@
 .cbf-eng-console:
   tags:
-    - ska-k8srunner-za-itf
+    # - ska-k8srunner-za-itf
     - .staging_rules
   stage: platform
   variables:

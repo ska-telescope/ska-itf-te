@@ -1,7 +1,7 @@
 .staging-env:
   stage: staging
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   extends:
     - .staging_rules
   variables:
