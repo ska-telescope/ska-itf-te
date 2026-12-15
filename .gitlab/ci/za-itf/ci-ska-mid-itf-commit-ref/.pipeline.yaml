@@ -80,6 +80,7 @@ info-sut-on-demand:
     action: stop
 
 k8s-test-runner:
+  stage: test
   tags:
     # - ska-k8srunner-za-itf
   artifacts:
@@ -146,6 +147,7 @@ k8s-test-runner:
     K8S_SKIP_DEP_BUILD: "true"
 
 stop-k8s-test-runner:
+  stage: test
   # tags:
   #   - ska-k8srunner-za-itf
   script:
