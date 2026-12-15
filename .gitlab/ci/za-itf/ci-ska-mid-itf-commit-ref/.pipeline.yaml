@@ -98,7 +98,7 @@ k8s-test-runner:
     - make vars
     - '[ -f .make/k8s.mk ] || (echo "File k8s.mk not included in Makefile; exit 1")'
     - "make help | grep k8s-test"
-    - kubectl delete deployment sut-config-inspector --namespace $KUBE_NAMESPACE --ignore-not-found
+    # - kubectl delete deployment sut-config-inspector --namespace $KUBE_NAMESPACE --ignore-not-found
     - bash .make/resources/gitlab_section.sh uv "Sync Python dependencies" uv sync --frozen --no-default-groups
     - bash .make/resources/gitlab_section.sh namespaces "Create namespaces" make sut-namespaces
     - export K8S_UMBRELLA_CHART_PATH=$(ls -t ./chart.tmp/ska-mid-[0-9]*.tgz | head -n1)

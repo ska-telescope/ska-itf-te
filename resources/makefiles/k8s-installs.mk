@@ -70,10 +70,10 @@ remove-sut-deployment:
 	$(eval KUBE_NAMESPACE_SDP ?= $(KUBE_NAMESPACE)-sdp)
 	@make k8s-uninstall-chart || true
 	@echo "Attempted to uninstall Helm release $(HELM_RELEASE). Now forcefully removing all resources in the namespace $(KUBE_NAMESPACE):"
-	@kubectl -n $(KUBE_NAMESPACE) delete pods,svc,daemonsets,deployments,replicasets,statefulsets,cronjobs,jobs,ingresses,configmaps --all --ignore-not-found --force
+	@kubectl -n $(KUBE_NAMESPACE) delete pods,svc,deployments,replicasets,statefulsets,cronjobs,jobs,ingresses,configmaps --all --ignore-not-found --force
 	@if kubectl get namespace $(KUBE_NAMESPACE_SDP) 2>/dev/null; then \
 		echo "Removing resources from SDP namespace $(KUBE_NAMESPACE_SDP):"; \
-		kubectl -n $(KUBE_NAMESPACE_SDP) delete pods,svc,daemonsets,deployments,replicasets,statefulsets,cronjobs,jobs,ingresses,configmaps --all --ignore-not-found --force; \
+		kubectl -n $(KUBE_NAMESPACE_SDP) delete pods,svc,deployments,replicasets,statefulsets,cronjobs,jobs,ingresses,configmaps --all --ignore-not-found --force; \
 	fi
 	@if [ "$(KEEP_NAMESPACE)" != "true" ]; then \
 		make k8s-delete-namespace || true; \
