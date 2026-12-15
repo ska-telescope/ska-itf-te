@@ -17,8 +17,8 @@ variables:
 
 .testing-env:
   stage: testing
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   extends:
     - .testing_rules
   variables:
@@ -47,8 +47,8 @@ variables:
 
 .testing_dish_env:
   stage: testing
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   extends:
     - .testing_rules
   image: $DEPLOY_IMAGE

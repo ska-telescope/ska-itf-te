@@ -38,8 +38,8 @@
         KUBE_NAMESPACE_PREFIX: integration-dish-lmc-
 
 .dish-lmc:
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   extends:
     - .dish-env
   needs:

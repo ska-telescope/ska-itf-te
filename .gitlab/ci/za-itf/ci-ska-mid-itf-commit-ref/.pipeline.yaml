@@ -2,8 +2,8 @@
 # # System Under Test Deployment and Test jobs
 # ############################################
 .ci-env:
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   variables:
     CONFIG: mid
     K8S_CHART: "ska-mid"
@@ -80,8 +80,8 @@ info-sut-on-demand:
     action: stop
 
 k8s-test-runner:
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   artifacts:
     name: "$CI_PROJECT_NAME-$CI_PIPELINE_ID"
     paths:
@@ -146,8 +146,8 @@ k8s-test-runner:
     K8S_SKIP_DEP_BUILD: "true"
 
 stop-k8s-test-runner:
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   script:
     - make remove-sut-deployment
   extends:
@@ -161,8 +161,8 @@ publish-k8s-test-results:
   needs:
     - k8s-test-runner
     - xray-publish
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   artifacts:
     name: "$CI_PROJECT_NAME-$CI_PIPELINE_ID"
     paths:

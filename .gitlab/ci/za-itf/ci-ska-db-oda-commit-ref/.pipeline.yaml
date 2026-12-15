@@ -1,6 +1,6 @@
 .oda:
-  tags:
-    - ska-k8srunner-za-itf
+  # tags:
+  #   - ska-k8srunner-za-itf
   stage: deploy-supplementary-services
   variables:
     CONFIG: mid
