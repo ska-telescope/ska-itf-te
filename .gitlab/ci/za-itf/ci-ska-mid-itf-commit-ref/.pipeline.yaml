@@ -96,6 +96,7 @@ k8s-test-runner:
       artifacts: true
   before_script:
     - make vars
+  script:
     - '[ -f .make/k8s.mk ] || (echo "File k8s.mk not included in Makefile; exit 1")'
     - "make help | grep k8s-test"
     # - kubectl delete deployment sut-config-inspector --namespace $KUBE_NAMESPACE --ignore-not-found
@@ -109,7 +110,6 @@ k8s-test-runner:
     - make itf-cbf-setup --dry
     - mkdir -p build config
     - make vars > build/make_vars.txt
-  script:
     - make integration-test TANGO_HOST=$TANGO_DATABASE_DS.$KUBE_NAMESPACE.svc.$CLUSTER_DOMAIN:10000 || true
     - echo "Test command exit code - $(cat build/status)"
     - make cbf-logs && make tmc-logs && make csp-logs
